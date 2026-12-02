@@ -17,6 +17,7 @@
 > 💼 **Current Role:** Lead Web Developer (Internship) at BMKG Yogyakarta  
 > 🔭 **Specialization:** Web Development, Automation Scripts, Machine Learning, Artificial Intelligence & IoT Integration  
 > 📍 **Location:** Yogyakarta / Batam, Indonesia  
+> 🌐 **Portfolio:** [fikriprisyabil.vercel.app](https://fikriprisyabil.vercel.app/)  
 > ⚡ **Fun Fact / Passion:** Suka memadukan automasi hardware/elektronika dengan arsitektur web modern.
 
 ---
@@ -142,6 +143,10 @@ Here are key web portals and internal systems I have designed and developed as *
 ### 🤝 Connect with me
 
 <p align="left">
+  <a href="https://fikriprisyabil.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/fikri-rizkia-prisyabil-a26112269/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
