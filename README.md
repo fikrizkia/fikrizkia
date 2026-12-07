@@ -125,17 +125,17 @@ Here are key web portals and internal systems I have designed and developed as *
 </p>
 
 <!--START_SECTION:weekly_activity-->
-##### 📅 I'm Most Productive on Friday — Aktivitas Mingguan
+##### 📅 I'm Most Productive on Sunday — Aktivitas Mingguan
 
 | Hari | Total Commits | Persentase Aktivitas |
 | :--- | :---: | :---: |
-| **Monday** | 382 commits | `11.71 %` |
-| **Tuesday** | 468 commits | `14.35 %` |
-| **Wednesday** | 491 commits | `15.06 %` |
-| **Thursday** | 421 commits | `12.91 %` |
-| **Friday** | 521 commits | **15.98 %** 🚀 |
-| **Saturday** | 492 commits | `15.09 %` |
-| **Sunday** | 486 commits | `14.90 %` |
+| **Monday** | 501 commits | `14.55 %` |
+| **Tuesday** | 468 commits | `13.59 %` |
+| **Wednesday** | 491 commits | `14.26 %` |
+| **Thursday** | 421 commits | `12.22 %` |
+| **Friday** | 521 commits | `15.13 %` |
+| **Saturday** | 492 commits | `14.29 %` |
+| **Sunday** | 550 commits | **15.97 %** 🚀 |
 <!--END_SECTION:weekly_activity-->
 
 ---
