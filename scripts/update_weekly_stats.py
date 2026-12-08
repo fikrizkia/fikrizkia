@@ -14,12 +14,34 @@ from datetime import datetime, timedelta, timezone
 USERNAME = os.environ.get("GITHUB_USERNAME", "fikrizkia")
 TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
 README_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "README.md")
+LOOKBACK_DAYS = int(os.environ.get("STATS_LOOKBACK_DAYS", "365"))
+MAX_PAGES_PER_REPO = int(os.environ.get("MAX_PAGES_PER_REPO", "50"))
+EXCLUDED_REPOS = {
+    r.strip().lower()
+    for r in os.environ.get("EXCLUDED_REPOS", "").split(",")
+    if r.strip()
+}
+
+BOT_COMMIT_PATTERNS = (
+    "[skip ci]",
+    "chore(feeds):",
+    "chore: auto-update",
+    "real-time delta update bmkg",
+    "cloud backup delta sync",
+)
 
 WIB = timezone(timedelta(hours=7))
 DAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
 START_MARKER = "<!--START_SECTION:weekly_activity-->"
 END_MARKER = "<!--END_SECTION:weekly_activity-->"
+
+
+def is_bot_commit(author_login: str, author_name: str, author_email: str, message: str) -> bool:
+    if "[bot]" in author_login or "[bot]" in author_name or "github-actions" in author_email:
+        return True
+    msg_lower = message.lower()
+    return any(pattern in msg_lower for pattern in BOT_COMMIT_PATTERNS)
 
 
 def github_request(url: str):
@@ -62,14 +84,19 @@ def fetch_weekly_commits():
     repos = fetch_repos()
     days_count = [0] * 7
     seen_shas = set()
+    since_iso = (datetime.now(timezone.utc) - timedelta(days=LOOKBACK_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     for repo in repos:
         if repo.get("fork"):
             continue
+        repo_name = (repo.get("name") or "").lower()
         full_name = repo.get("full_name", f"{USERNAME}/{repo['name']}")
+        if repo_name in EXCLUDED_REPOS or full_name.lower() in EXCLUDED_REPOS:
+            continue
+
         page = 1
-        while True:
-            url = f"https://api.github.com/repos/{full_name}/commits?per_page=100&page={page}"
+        while page <= MAX_PAGES_PER_REPO:
+            url = f"https://api.github.com/repos/{full_name}/commits?since={since_iso}&per_page=100&page={page}"
             try:
                 commits = github_request(url)
             except Exception:
@@ -84,9 +111,14 @@ def fetch_weekly_commits():
                     continue
 
                 author_login = ((c.get("author") or {}).get("login") or "").lower()
-                commit_author = ((c.get("commit") or {}).get("author") or {})
+                commit_obj = c.get("commit") or {}
+                commit_author = commit_obj.get("author") or {}
                 author_name = (commit_author.get("name") or "").lower()
                 author_email = (commit_author.get("email") or "").lower()
+                commit_msg = commit_obj.get("message") or ""
+
+                if is_bot_commit(author_login, author_name, author_email, commit_msg):
+                    continue
 
                 if (
                     author_login == USERNAME.lower()

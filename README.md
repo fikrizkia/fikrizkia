@@ -110,7 +110,7 @@ Here are key web portals and internal systems I have designed and developed as *
 
 <!-- GitHub Activity & Languages Overview (Larger & Crisp Layout) -->
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=fikrizkia&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" width="49%" alt="Fikri's GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=fikrizkia&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&hide_rank=true" width="49%" alt="Fikri's GitHub Stats" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=fikrizkia&layout=compact&theme=tokyonight&hide_border=true" width="49%" alt="Fikri's Top Languages" />
 </p>
 
@@ -125,17 +125,17 @@ Here are key web portals and internal systems I have designed and developed as *
 </p>
 
 <!--START_SECTION:weekly_activity-->
-##### 📅 I'm Most Productive on Monday — Aktivitas Mingguan
+##### 📅 I'm Most Productive on Tuesday — Aktivitas Mingguan
 
 | Hari | Total Commits | Persentase Aktivitas |
 | :--- | :---: | :---: |
-| **Monday** | 598 commits | **16.36 %** 🚀 |
-| **Tuesday** | 582 commits | `15.92 %` |
-| **Wednesday** | 491 commits | `13.43 %` |
-| **Thursday** | 421 commits | `11.52 %` |
-| **Friday** | 521 commits | `14.25 %` |
-| **Saturday** | 492 commits | `13.46 %` |
-| **Sunday** | 550 commits | `15.05 %` |
+| **Monday** | 72 commits | `12.20 %` |
+| **Tuesday** | 129 commits | **21.86 %** 🚀 |
+| **Wednesday** | 67 commits | `11.36 %` |
+| **Thursday** | 93 commits | `15.76 %` |
+| **Friday** | 79 commits | `13.39 %` |
+| **Saturday** | 75 commits | `12.71 %` |
+| **Sunday** | 75 commits | `12.71 %` |
 <!--END_SECTION:weekly_activity-->
 
 ---
