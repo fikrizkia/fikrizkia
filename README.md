@@ -148,13 +148,13 @@ Here are key web portals and internal systems I have designed and developed as *
 
 | Hari | Total Commits | Persentase Aktivitas |
 | :--- | :---: | :---: |
-| **Monday** | 80 commits | `11.59 %` |
-| **Tuesday** | 148 commits | **21.45 %** 🚀 |
-| **Wednesday** | 99 commits | `14.35 %` |
-| **Thursday** | 113 commits | `16.38 %` |
-| **Friday** | 100 commits | `14.49 %` |
-| **Saturday** | 75 commits | `10.87 %` |
-| **Sunday** | 75 commits | `10.87 %` |
+| **Monday** | 81 commits | `11.67 %` |
+| **Tuesday** | 148 commits | **21.33 %** 🚀 |
+| **Wednesday** | 99 commits | `14.27 %` |
+| **Thursday** | 113 commits | `16.28 %` |
+| **Friday** | 100 commits | `14.41 %` |
+| **Saturday** | 75 commits | `10.81 %` |
+| **Sunday** | 78 commits | `11.24 %` |
 <!--END_SECTION:weekly_activity-->
 
 ---
